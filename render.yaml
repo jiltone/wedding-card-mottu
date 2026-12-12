@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: ishara-dinusha-registration
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: ./public
+    pullRequestPreviewsEnabled: false
