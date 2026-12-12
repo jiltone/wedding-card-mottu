@@ -1,0 +1,1380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ishara &amp; Dinusha | Marriage Registration Invitation</title>
+<meta name="description" content="Together with our families, we request the pleasure of your company at our marriage registration on 21 December 2026.">
+
+<!-- Open Graph / WhatsApp, Facebook link preview -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jiltone.github.io/wedding-card-mottu/">
+<meta property="og:title" content="Ishara &amp; Dinusha | Marriage Registration">
+<meta property="og:description" content="Together with our families, we request the pleasure of your company at our marriage registration on 21 December 2026.">
+<meta property="og:image" content="https://jiltone.github.io/wedding-card-mottu/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ishara &amp; Dinusha | Marriage Registration">
+<meta name="twitter:description" content="Together with our families, we request the pleasure of your company at our marriage registration on 21 December 2026.">
+<meta name="twitter:image" content="https://jiltone.github.io/wedding-card-mottu/preview.jpg">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Great+Vibes&family=Noto+Serif+Sinhala:wght@400;600&family=Marcellus&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Tailwind (CDN, rapid styling) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          maroon: {
+            DEFAULT: '#5c0f1f',
+            dark: '#3d0a15',
+            light: '#7a1c2e'
+          },
+          gold: {
+            DEFAULT: '#c9a24b',
+            light: '#e6d4a3',
+            dark: '#a37f2f'
+          },
+          terracotta: {
+            DEFAULT: '#c98a4b',
+            light: '#e8c9a0',
+            dark: '#a15c2e'
+          },
+          ivory: '#fdf8ef'
+        },
+        fontFamily: {
+          heading: ['"Cormorant Garamond"', 'serif'],
+          display: ['"Marcellus"', 'serif'],
+          script: ['"Great Vibes"', 'cursive'],
+          sinhala: ['"Noto Serif Sinhala"', 'serif'],
+          body: ['"Poppins"', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: #fdf8ef;
+    font-family: 'Poppins', sans-serif;
+    color: #3d0a15;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+  }
+  h1, h2, h3, .font-heading { font-family: 'Cormorant Garamond', serif; }
+
+  /* ---------- Liyawela-inspired motif background ---------- */
+  .motif-bg {
+    background-color: #fdf8ef;
+    background-image:
+      radial-gradient(circle at 10% 10%, rgba(201,162,75,0.10) 0, transparent 45%),
+      radial-gradient(circle at 90% 20%, rgba(92,15,31,0.06) 0, transparent 40%),
+      radial-gradient(circle at 20% 90%, rgba(201,162,75,0.10) 0, transparent 40%),
+      radial-gradient(circle at 85% 85%, rgba(92,15,31,0.07) 0, transparent 45%);
+  }
+
+  .liyawela-border {
+    position: relative;
+  }
+  .liyawela-border::before,
+  .liyawela-border::after {
+    content: '';
+    display: block;
+    height: 28px;
+    background-repeat: repeat-x;
+    background-position: center;
+    background-size: 120px 28px;
+    opacity: 0.55;
+  }
+  .liyawela-border::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='28' viewBox='0 0 120 28'%3E%3Cg fill='none' stroke='%23c9a24b' stroke-width='1.5'%3E%3Cpath d='M0 14 Q15 0 30 14 Q45 28 60 14 Q75 0 90 14 Q105 28 120 14'/%3E%3Ccircle cx='15' cy='14' r='3'/%3E%3Ccircle cx='45' cy='14' r='3'/%3E%3Ccircle cx='75' cy='14' r='3'/%3E%3Ccircle cx='105' cy='14' r='3'/%3E%3C/g%3E%3C/svg%3E");
+    transform: rotate(180deg);
+  }
+  .liyawela-border::after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='28' viewBox='0 0 120 28'%3E%3Cg fill='none' stroke='%23c9a24b' stroke-width='1.5'%3E%3Cpath d='M0 14 Q15 0 30 14 Q45 28 60 14 Q75 0 90 14 Q105 28 120 14'/%3E%3Ccircle cx='15' cy='14' r='3'/%3E%3Ccircle cx='45' cy='14' r='3'/%3E%3Ccircle cx='75' cy='14' r='3'/%3E%3Ccircle cx='105' cy='14' r='3'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  /* fade-in reveal — driven by the panel deck (`.panel.active .reveal`),
+     not IntersectionObserver, since panels aren't in normal scroll flow */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    transition-delay: var(--reveal-delay, 0s);
+    will-change: transform, opacity;
+  }
+  .panel.active .reveal {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .gold-line {
+    height: 1px;
+    background: linear-gradient(to right, transparent, #c9a24b, transparent);
+  }
+
+  /* Lotus-style section divider */
+  .lotus-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #c9a24b;
+    font-size: 20px;
+    letter-spacing: 6px;
+  }
+  .lotus-divider::before,
+  .lotus-divider::after {
+    content: '';
+    flex: 1;
+    max-width: 120px;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #c9a24b);
+  }
+  .lotus-divider::after { background: linear-gradient(to left, transparent, #c9a24b); }
+
+  .card-shadow {
+    box-shadow: 0 10px 40px -12px rgba(61,10,21,0.25);
+  }
+
+  .btn-gold {
+    background: linear-gradient(135deg, #c9a24b, #a37f2f);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .btn-gold:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px -6px rgba(163,127,47,0.6);
+  }
+
+  .countdown-box {
+    backdrop-filter: blur(2px);
+    box-shadow: 0 8px 20px -8px rgba(161,92,46,0.25);
+  }
+
+  /* Kandyan-style repeating dot/diamond divider */
+  .kandyan-divider {
+    height: 2px;
+    background-image: linear-gradient(45deg, #c9a24b 25%, transparent 25%, transparent 75%, #c9a24b 75%),
+                       linear-gradient(45deg, #c9a24b 25%, transparent 25%, transparent 75%, #c9a24b 75%);
+    background-size: 14px 14px;
+    background-position: 0 0, 7px 7px;
+    opacity: 0.6;
+  }
+
+  /* ---------- Hero mandala backdrop ---------- */
+  .mandala-backdrop {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 420px;
+    max-width: 130vw;
+    height: auto;
+    pointer-events: none;
+    animation: mandala-spin 90s linear infinite;
+  }
+  @keyframes mandala-spin {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+  }
+
+  /* ==========================================================
+     Panel deck
+     ========================================================== */
+  .panel-deck {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  /* Structural rules only — timing/opacity/transform/filter for transitions,
+     the monogram animation, and the dot fill-in live in animations.css so
+     the transition styles are all editable from one file. */
+  .panel {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: scale(1.04);
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+  }
+  .panel.active {
+    pointer-events: auto;
+    z-index: 3;
+  }
+  .panel.outgoing {
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .panel-inner {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* large letter behind each panel's content (animated in animations.css) */
+  .panel-monogram {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    font-size: 40vh;
+    line-height: 1;
+    color: #5c0f1f;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* side navigation dots (fill-in animation lives in animations.css) */
+  #panel-dots {
+    position: fixed;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 50;
+  }
+  .panel-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(92,15,31,0.25);
+    border: 1px solid rgba(201,162,75,0.6);
+    cursor: pointer;
+    padding: 0;
+  }
+
+  /* Intro build-in + door-opening timing/animation now lives entirely in
+     intro-animations.css. Only the tap-to-skip hint's base layout stays here. */
+  .intro-hint {
+    opacity: 0;
+  }
+
+  /* ---------- Slow-zoom images/illustrations ---------- */
+  .slow-zoom-img {
+    opacity: 0;
+    transform: translateY(30px) scale(1.08);
+    transition: opacity 1.4s ease-out, transform 1.4s ease-out;
+    transition-delay: var(--reveal-delay, 0s);
+    will-change: transform, opacity;
+  }
+  .panel.active .slow-zoom-img {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  /* ---------- Event detail rows ---------- */
+  .event-row {
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    transition-delay: var(--row-delay, 0s);
+    will-change: transform, opacity;
+  }
+  .panel.active .event-row {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  .event-icon {
+    display: inline-block;
+    transform: scale(0.7);
+    opacity: 0;
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.4s ease;
+    transition-delay: var(--row-delay, 0s);
+  }
+  .panel.active .event-icon {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  /* ---------- Falling petals ---------- */
+  #petals-container {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 5;
+    overflow: hidden;
+  }
+  .petal {
+    position: absolute;
+    top: -20px;
+    background: linear-gradient(135deg, #e6d4a3, #c9a24b);
+    border-radius: 0 50%;
+    box-shadow: 0 0 8px rgba(201,162,75,0.4);
+    animation: fall-sway linear infinite;
+    will-change: transform, opacity;
+  }
+  @keyframes fall-sway {
+    0%   { transform: translateY(-40px) rotate(0deg) translateX(0); opacity: 0; }
+    10%  { opacity: var(--petal-opacity, 0.5); }
+    50%  { transform: translateY(50vh) rotate(180deg) translateX(var(--drift-x, 30px)); }
+    90%  { opacity: var(--petal-opacity, 0.5); }
+    100% { transform: translateY(105vh) rotate(360deg) translateX(calc(var(--drift-x, 30px) * -0.6)); opacity: 0; }
+  }
+
+  /* ---------- Soft floating light spots ---------- */
+  #light-spots-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+    overflow: hidden;
+  }
+  .light-spot {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(40px);
+    opacity: 0.15;
+    animation: spot-float var(--spot-duration, 16s) ease-in-out infinite;
+    will-change: transform;
+  }
+  @keyframes spot-float {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(var(--spot-x, 40px), var(--spot-y, -30px)); }
+  }
+
+  /* ---------- Music toggle ---------- */
+  #music-toggle {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: rgba(253,248,239,0.9);
+    border: 1px solid #c9a24b;
+    box-shadow: 0 8px 24px rgba(61,10,21,0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    z-index: 1000;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+  #music-toggle:hover { transform: scale(1.1); }
+  #music-toggle.playing { animation: spin 4s linear infinite; }
+  @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  #music-toggle.needs-tap { animation: music-nudge 1.1s ease-in-out infinite; }
+  @keyframes music-nudge {
+    0%, 100% { box-shadow: 0 8px 24px rgba(61,10,21,0.25); }
+    50% { box-shadow: 0 8px 24px rgba(61,10,21,0.25), 0 0 0 10px rgba(201,162,75,0.35); }
+  }
+
+  /* ---------- Water ripple click effect ---------- */
+  .click-ripple {
+    position: fixed;
+    border-radius: 50%;
+    border: 2px solid rgba(201,162,75,0.6);
+    box-shadow: 0 0 20px rgba(201,162,75,0.3), inset 0 0 15px rgba(230,212,163,0.5);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    animation: ripple-expand 1.2s cubic-bezier(.1,.8,.3,1) forwards;
+    z-index: 9998;
+  }
+  @keyframes ripple-expand {
+    0% { width: 0; height: 0; opacity: 1; }
+    100% { width: 220px; height: 220px; opacity: 0; }
+  }
+
+  /* ---------- Reduced motion ---------- */
+  /* Panel-transition motion is disabled in animations.css.
+     This covers everything else declared in this file. */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+    .reveal,
+    .slow-zoom-img, .event-row, .event-icon {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+    #petals-container, #light-spots-container { display: none !important; }
+  }
+</style>
+<!-- Page-transition animation CSS -->
+<link rel="stylesheet" href="animations.css">
+<!-- Intro build-in + door-opening animation CSS -->
+<link rel="stylesheet" href="intro-animations.css">
+<!-- Dark cover opening page CSS -->
+<link rel="stylesheet" href="cover-intro.css">
+</head>
+
+<body class="motif-bg overflow-x-hidden">
+
+<!-- ===================== Falling Petals (ambient background) ===================== -->
+<div id="petals-container"></div>
+
+<!-- ===================== Soft light spots (ambient background) ===================== -->
+<div id="light-spots-container"></div>
+
+<!-- ===================== Panel navigation dots ===================== -->
+<div id="panel-dots"></div>
+
+<!-- ===================== Curtain / petal-wipe transition layers ===================== -->
+<div id="curtain-sweep"></div>
+<div id="petalwipe-layer"></div>
+
+<!-- ===================== Music Toggle ===================== -->
+<div id="music-toggle" title="Play background music">🎵</div>
+<audio id="bg-music" loop>
+  <!-- Add your own track at this path to enable music -->
+  <source src="bg-music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- ===================== Panel Deck ===================== -->
+<div class="panel-deck" id="panel-deck" data-transition="crossfade">
+
+  <!-- ---------- Panel 0: Cover / Intro ---------- -->
+  <section class="panel cover-panel" data-panel="0" data-initial="I">
+    <div class="panel-monogram" aria-hidden="true">I</div>
+
+    <!-- ornate double-line border frame -->
+    <span class="cover-frame cover-frame-outer" aria-hidden="true"></span>
+    <span class="cover-frame cover-frame-inner" aria-hidden="true"></span>
+
+    <!-- corner flourishes (one shape, reused + mirrored per corner) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <symbol id="corner-flourish" viewBox="0 0 60 60">
+        <path d="M4 4 C 4 22, 22 4, 40 4" fill="none" stroke="currentColor" stroke-width="1.1"/>
+        <path d="M4 4 C 22 4, 4 22, 4 40" fill="none" stroke="currentColor" stroke-width="1.1"/>
+        <path d="M15 4.5 C 19.5 10.5 19 15 12.5 17" fill="none" stroke="currentColor" stroke-width="0.9"/>
+        <path d="M4.5 15 C 10.5 19.5 15 19 17 12.5" fill="none" stroke="currentColor" stroke-width="0.9"/>
+        <circle cx="4" cy="4" r="2.2" fill="currentColor"/>
+      </symbol>
+    </svg>
+    <svg class="cover-flourish ccf-tl" aria-hidden="true"><use href="#corner-flourish"/></svg>
+    <svg class="cover-flourish ccf-tr" aria-hidden="true"><use href="#corner-flourish"/></svg>
+    <svg class="cover-flourish ccf-bl" aria-hidden="true"><use href="#corner-flourish"/></svg>
+    <svg class="cover-flourish ccf-br" aria-hidden="true"><use href="#corner-flourish"/></svg>
+
+    <!-- sun / moon motifs -->
+    <svg class="cover-sun" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="34" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 7" opacity="0.6"/>
+      <circle cx="50" cy="50" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="50" cy="50" r="6" fill="currentColor"/>
+      <g stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+        <line x1="50" y1="2" x2="50" y2="15"/>
+        <line x1="50" y1="85" x2="50" y2="98"/>
+        <line x1="2" y1="50" x2="15" y2="50"/>
+        <line x1="85" y1="50" x2="98" y2="50"/>
+        <line x1="14.6" y1="14.6" x2="23.5" y2="23.5"/>
+        <line x1="76.5" y1="76.5" x2="85.4" y2="85.4"/>
+        <line x1="85.4" y1="14.6" x2="76.5" y2="23.5"/>
+        <line x1="23.5" y1="76.5" x2="14.6" y2="85.4"/>
+      </g>
+    </svg>
+    <svg class="cover-moon" viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M62 18 A28 28 0 1 0 62 82 A22 22 0 1 1 62 18 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M82 68 L85.2 75.2 L92.4 78.4 L85.2 81.6 L82 88.8 L78.8 81.6 L71.6 78.4 L78.8 75.2 Z" fill="currentColor" opacity="0.9"/>
+      <circle cx="22" cy="22" r="2" fill="currentColor" opacity="0.7"/>
+    </svg>
+
+    <div class="intro-content relative flex flex-col items-center text-center px-6 max-w-lg mx-auto z-10">
+
+      <p class="intro-title-line font-body text-gold text-[11px] sm:text-sm uppercase tracking-[0.5em] mt-20 sm:mt-24 mb-5">The Marriage Registration Of</p>
+
+      <h1 class="intro-names font-heading text-5xl sm:text-6xl text-ivory leading-tight">Ishara</h1>
+      <span class="intro-names font-script text-3xl sm:text-4xl text-gold my-1">&amp;</span>
+      <h1 class="intro-names font-heading text-5xl sm:text-6xl text-ivory leading-tight mb-10">Dinusha</h1>
+
+      <button type="button" class="intro-hint cover-open-btn">Open Invitation</button>
+    </div>
+  </section>
+
+  <!-- ---------- Panel 1: Couple ---------- -->
+  <section class="panel arch-target" data-panel="1" data-initial="C">
+    <div class="panel-monogram" aria-hidden="true">C</div>
+
+    <div class="relative flex flex-col items-center text-center px-6 z-10">
+      <!-- Couple illustration, with a lace mandala backdrop -->
+      <div class="reveal slow-zoom-img relative mb-2 flex items-center justify-center">
+        <svg class="mandala-backdrop" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <g id="petal">
+              <path d="M200 26 C218 55 220 82 200 112 C180 82 182 55 200 26 Z" fill="none" stroke="#c98a4b" stroke-width="1"/>
+              <path d="M200 40 C210 60 211 78 200 98 C189 78 190 60 200 40 Z" fill="#e8c9a0" opacity="0.35"/>
+              <circle cx="200" cy="46" r="2.2" fill="#c98a4b"/>
+            </g>
+            <g id="petal-sm">
+              <path d="M200 70 C209 88 209 104 200 120 C191 104 191 88 200 70 Z" fill="none" stroke="#c98a4b" stroke-width="0.8"/>
+              <circle cx="200" cy="78" r="1.6" fill="#c98a4b"/>
+            </g>
+            <g id="dot-ring">
+              <circle cx="200" cy="18" r="1.6" fill="#c98a4b"/>
+            </g>
+          </defs>
+
+          <g opacity="0.6">
+            <circle cx="200" cy="200" r="185" fill="none" stroke="#c98a4b" stroke-width="0.5"/>
+            <circle cx="200" cy="200" r="150" fill="none" stroke="#c98a4b" stroke-width="0.6"/>
+            <circle cx="200" cy="200" r="115" fill="none" stroke="#c98a4b" stroke-width="0.5" stroke-dasharray="1 5"/>
+            <circle cx="200" cy="200" r="75" fill="none" stroke="#c98a4b" stroke-width="0.7"/>
+            <circle cx="200" cy="200" r="34" fill="none" stroke="#c98a4b" stroke-width="0.8"/>
+
+            <!-- outer ring of large petals -->
+            <g>
+              <use href="#petal" transform="rotate(0 200 200)"/>
+              <use href="#petal" transform="rotate(22.5 200 200)"/>
+              <use href="#petal" transform="rotate(45 200 200)"/>
+              <use href="#petal" transform="rotate(67.5 200 200)"/>
+              <use href="#petal" transform="rotate(90 200 200)"/>
+              <use href="#petal" transform="rotate(112.5 200 200)"/>
+              <use href="#petal" transform="rotate(135 200 200)"/>
+              <use href="#petal" transform="rotate(157.5 200 200)"/>
+              <use href="#petal" transform="rotate(180 200 200)"/>
+              <use href="#petal" transform="rotate(202.5 200 200)"/>
+              <use href="#petal" transform="rotate(225 200 200)"/>
+              <use href="#petal" transform="rotate(247.5 200 200)"/>
+              <use href="#petal" transform="rotate(270 200 200)"/>
+              <use href="#petal" transform="rotate(292.5 200 200)"/>
+              <use href="#petal" transform="rotate(315 200 200)"/>
+              <use href="#petal" transform="rotate(337.5 200 200)"/>
+            </g>
+
+            <!-- inner ring of smaller petals, offset -->
+            <g>
+              <use href="#petal-sm" transform="rotate(11.25 200 200)"/>
+              <use href="#petal-sm" transform="rotate(33.75 200 200)"/>
+              <use href="#petal-sm" transform="rotate(56.25 200 200)"/>
+              <use href="#petal-sm" transform="rotate(78.75 200 200)"/>
+              <use href="#petal-sm" transform="rotate(101.25 200 200)"/>
+              <use href="#petal-sm" transform="rotate(123.75 200 200)"/>
+              <use href="#petal-sm" transform="rotate(146.25 200 200)"/>
+              <use href="#petal-sm" transform="rotate(168.75 200 200)"/>
+              <use href="#petal-sm" transform="rotate(191.25 200 200)"/>
+              <use href="#petal-sm" transform="rotate(213.75 200 200)"/>
+              <use href="#petal-sm" transform="rotate(236.25 200 200)"/>
+              <use href="#petal-sm" transform="rotate(258.75 200 200)"/>
+              <use href="#petal-sm" transform="rotate(281.25 200 200)"/>
+              <use href="#petal-sm" transform="rotate(303.75 200 200)"/>
+              <use href="#petal-sm" transform="rotate(326.25 200 200)"/>
+              <use href="#petal-sm" transform="rotate(348.75 200 200)"/>
+            </g>
+
+            <!-- outer lace dot ring -->
+            <g>
+              <use href="#dot-ring" transform="rotate(0 200 200)"/>
+              <use href="#dot-ring" transform="rotate(15 200 200)"/>
+              <use href="#dot-ring" transform="rotate(30 200 200)"/>
+              <use href="#dot-ring" transform="rotate(45 200 200)"/>
+              <use href="#dot-ring" transform="rotate(60 200 200)"/>
+              <use href="#dot-ring" transform="rotate(75 200 200)"/>
+              <use href="#dot-ring" transform="rotate(90 200 200)"/>
+              <use href="#dot-ring" transform="rotate(105 200 200)"/>
+              <use href="#dot-ring" transform="rotate(120 200 200)"/>
+              <use href="#dot-ring" transform="rotate(135 200 200)"/>
+              <use href="#dot-ring" transform="rotate(150 200 200)"/>
+              <use href="#dot-ring" transform="rotate(165 200 200)"/>
+              <use href="#dot-ring" transform="rotate(180 200 200)"/>
+              <use href="#dot-ring" transform="rotate(195 200 200)"/>
+              <use href="#dot-ring" transform="rotate(210 200 200)"/>
+              <use href="#dot-ring" transform="rotate(225 200 200)"/>
+              <use href="#dot-ring" transform="rotate(240 200 200)"/>
+              <use href="#dot-ring" transform="rotate(255 200 200)"/>
+              <use href="#dot-ring" transform="rotate(270 200 200)"/>
+              <use href="#dot-ring" transform="rotate(285 200 200)"/>
+              <use href="#dot-ring" transform="rotate(300 200 200)"/>
+              <use href="#dot-ring" transform="rotate(315 200 200)"/>
+              <use href="#dot-ring" transform="rotate(330 200 200)"/>
+              <use href="#dot-ring" transform="rotate(345 200 200)"/>
+            </g>
+          </g>
+        </svg>
+
+        <img src="assets/couple-illustration-transparent.png" alt="Ishara and Dinusha" class="relative w-48 sm:w-60 h-auto drop-shadow-lg">
+      </div>
+
+      <div class="reveal gold-line w-40 my-6"></div>
+
+      <p class="reveal font-heading italic text-terracotta-dark text-lg sm:text-2xl tracking-wide leading-relaxed max-w-md mb-4">
+        Together with their families
+      </p>
+
+      <p class="reveal font-body text-maroon-dark/80 text-sm sm:text-base max-w-md">
+        Warmly request the honour of your presence at the marriage registration of
+      </p>
+    </div>
+  </section>
+
+  <!-- ---------- Panel 2: The Couple ---------- -->
+  <section class="panel" data-panel="2" data-initial="I">
+    <div class="panel-monogram" aria-hidden="true">I</div>
+
+    <div class="panel-inner relative z-10 px-6 py-16 sm:py-20">
+      <div class="max-w-3xl mx-auto flex flex-col items-center text-center">
+
+        <!-- 21 | 12 date monogram -->
+        <div class="reveal relative mx-auto mb-3" style="width: max-content;">
+          <div class="relative grid grid-cols-2 gap-x-5 sm:gap-x-8 gap-y-1">
+            <span class="font-heading font-semibold text-4xl sm:text-6xl text-maroon-dark text-right tracking-wide" style="font-variant-numeric: lining-nums;">21</span>
+            <span class="font-heading font-semibold text-4xl sm:text-6xl text-maroon-dark text-left tracking-wide" style="font-variant-numeric: lining-nums;">12</span>
+          </div>
+          <div class="absolute top-0 bottom-0 left-1/2 w-px bg-gold-dark/50 -translate-x-1/2"></div>
+        </div>
+
+        <p class="reveal font-body text-[10px] sm:text-xs uppercase tracking-[0.35em] text-maroon-dark/60 mb-10">Our Registration Day</p>
+
+        <!-- The couple -->
+        <div class="grid sm:grid-cols-2 gap-8 w-full">
+
+          <div class="event-row reveal bg-white/60 rounded-2xl card-shadow border border-gold/30 p-8 text-center relative overflow-hidden" style="--row-delay: 0s;">
+            <div class="absolute -top-6 -right-6 w-24 h-24 rounded-full bg-gold/10"></div>
+            <p class="text-gold-dark text-base mb-4" aria-hidden="true">&#10022;</p>
+
+            <h2 class="font-script text-6xl sm:text-7xl text-maroon leading-none mb-3">Ishara</h2>
+            <p class="font-heading text-xl sm:text-2xl text-maroon-dark tracking-wide mb-4">Ishara Sampath</p>
+            <div class="gold-line w-16 mx-auto mb-4"></div>
+
+            <p class="font-body text-sm text-maroon-dark/80 italic">
+              A kind heart and a steady hand, ready to begin a new chapter together.
+            </p>
+          </div>
+
+          <div class="event-row reveal bg-white/60 rounded-2xl card-shadow border border-gold/30 p-8 text-center relative overflow-hidden" style="--row-delay: 0.18s;">
+            <div class="absolute -top-6 -right-6 w-24 h-24 rounded-full bg-gold/10"></div>
+            <p class="text-gold-dark text-base mb-4" aria-hidden="true">&#10022;</p>
+
+            <h2 class="font-script text-6xl sm:text-7xl text-maroon leading-none mb-3">Dinusha</h2>
+            <p class="font-heading text-xl sm:text-2xl text-maroon-dark tracking-wide mb-4">Dinusha Ranathunga</p>
+            <div class="gold-line w-16 mx-auto mb-4"></div>
+
+            <p class="font-body text-sm text-maroon-dark/80 italic">
+              A gentle soul and a joyful spirit, ready to begin a new chapter together.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- Panel 3: Event Details (date, registration, venue map) ---------- -->
+  <section class="panel" data-panel="3" data-initial="E">
+    <div class="panel-monogram" aria-hidden="true">E</div>
+
+    <div class="panel-inner relative z-10 px-6 py-16 sm:py-20">
+      <div class="max-w-2xl mx-auto flex flex-col items-center text-center">
+
+        <!-- Save-the-date focal point -->
+        <div class="reveal relative flex flex-col items-center mt-1 mb-3">
+          <p class="font-body text-terracotta-dark/80 text-[11px] sm:text-xl uppercase tracking-[0.4em] mb-1">
+            Monday &middot; December &middot; 2026
+          </p>
+          <div class="flex items-center gap-4 sm:gap-6">
+            <span class="gold-line w-10 sm:w-14"></span>
+            <span class="font-display font-bold leading-none text-maroon text-7xl sm:text-8xl inline-flex items-start" style="text-shadow: 0 6px 24px rgba(201,162,75,0.4); font-variant-numeric: lining-nums;">
+              21<span class="text-2xl sm:text-3xl mt-2 sm:mt-3 ml-0.5 text-terracotta-dark">st</span>
+            </span>
+            <span class="gold-line w-10 sm:w-14"></span>
+          </div>
+        </div>
+
+        <p class="reveal relative font-display text-xl sm:text-3xl mt-1 mb-8 tracking-wide text-maroon font-medium">
+          Ceylon Elegance Villa, Kurunegala
+        </p>
+
+        <!-- Countdown -->
+        <div class="reveal relative flex flex-wrap justify-center gap-3 sm:gap-5" id="countdown">
+          <div class="countdown-box rounded-xl px-4 py-3 sm:px-6 sm:py-4 min-w-[70px] sm:min-w-[90px] bg-white/70 border-terracotta/40">
+            <div class="text-2xl sm:text-4xl font-heading font-semibold text-maroon-dark" id="cd-days">00</div>
+            <div class="text-[10px] sm:text-xs uppercase tracking-widest text-terracotta-dark mt-1">Days</div>
+          </div>
+          <div class="countdown-box rounded-xl px-4 py-3 sm:px-6 sm:py-4 min-w-[70px] sm:min-w-[90px] bg-white/70 border-terracotta/40">
+            <div class="text-2xl sm:text-4xl font-heading font-semibold text-maroon-dark" id="cd-hours">00</div>
+            <div class="text-[10px] sm:text-xs uppercase tracking-widest text-terracotta-dark mt-1">Hours</div>
+          </div>
+          <div class="countdown-box rounded-xl px-4 py-3 sm:px-6 sm:py-4 min-w-[70px] sm:min-w-[90px] bg-white/70 border-terracotta/40">
+            <div class="text-2xl sm:text-4xl font-heading font-semibold text-maroon-dark" id="cd-minutes">00</div>
+            <div class="text-[10px] sm:text-xs uppercase tracking-widest text-terracotta-dark mt-1">Minutes</div>
+          </div>
+          <div class="countdown-box rounded-xl px-4 py-3 sm:px-6 sm:py-4 min-w-[70px] sm:min-w-[90px] bg-white/70 border-terracotta/40">
+            <div class="text-2xl sm:text-4xl font-heading font-semibold text-maroon-dark" id="cd-seconds">00</div>
+            <div class="text-[10px] sm:text-xs uppercase tracking-widest text-terracotta-dark mt-1">Seconds</div>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          id="add-to-calendar"
+          class="reveal btn-gold inline-flex items-center gap-2 text-maroon-dark font-semibold text-sm uppercase tracking-widest rounded-full px-8 py-3 mt-8">
+          <span aria-hidden="true">📅</span> Add to Calendar
+        </button>
+
+        <!-- Wedding Events header -->
+        <div class="reveal flex flex-col items-center mt-6 mb-8">
+          <p class="text-gold-dark uppercase tracking-[0.35em] text-xs mb-2">Celebrate With Us</p>
+          <h2 class="font-heading text-4xl sm:text-5xl text-maroon-dark">Marriage Registration</h2>
+          <div class="flex items-center gap-3 mt-4 w-48">
+            <span class="gold-line flex-1"></span>
+            <span class="text-gold-dark text-base" aria-hidden="true">&#10084;</span>
+            <span class="gold-line flex-1"></span>
+          </div>
+        </div>
+
+        <!-- Registration -->
+        <div class="flex flex-col gap-6 w-full">
+          <div class="event-row reveal bg-white/70 rounded-3xl card-shadow border border-gold/30 p-4 sm:p-6 flex flex-row items-center gap-4 sm:gap-6 text-left" style="--row-delay: 0s;">
+            <div class="event-icon w-24 h-24 sm:w-36 sm:h-36 shrink-0 rounded-2xl overflow-hidden bg-gradient-to-br from-ivory to-gold-light/60 border border-gold/40 flex items-center justify-center">
+              <svg viewBox="0 0 100 100" class="w-16 h-16 sm:w-24 sm:h-24" fill="none" stroke="#a37f2f" stroke-width="3" aria-hidden="true">
+                <circle cx="38" cy="58" r="20"/>
+                <circle cx="62" cy="58" r="20"/>
+                <path d="M54 30 L62 22 L70 30 L62 38 Z" fill="#e6d4a3"/>
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <h3 class="font-heading text-xl sm:text-3xl text-maroon mb-2 sm:mb-3">Registration Ceremony</h3>
+              <div class="space-y-1.5 sm:space-y-2 text-xs sm:text-sm text-maroon-dark/80">
+                <p class="flex items-center gap-2"><span class="text-gold-dark" aria-hidden="true">📅</span> Monday, 21 December 2026</p>
+                <p class="flex items-center gap-2"><span class="text-gold-dark" aria-hidden="true">🕒</span> 10:37 AM (auspicious time)</p>
+                <p class="flex items-center gap-2"><span class="text-gold-dark" aria-hidden="true">📍</span> Ceylon Elegance Villa, Kurunegala</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="kandyan-divider max-w-4xl w-full mx-auto my-10"></div>
+
+        <!-- Venue + map -->
+        <div class="reveal bg-white/60 rounded-2xl card-shadow border border-gold/30 overflow-hidden w-full">
+          <div class="p-8 text-center">
+            <p class="text-gold-dark uppercase tracking-[0.35em] text-xs mb-2">The Venue</p>
+            <h3 class="font-heading text-3xl text-maroon mb-2">Ceylon Elegance Villa</h3>
+            <p class="font-body text-sm text-maroon-dark/80 max-w-md mx-auto">
+              Kurunegala, Sri Lanka
+            </p>
+          </div>
+
+          <img
+            src="assets/venue-ceylon-elegance.jpg"
+            alt="Ceylon Elegance Villa — open-air dining veranda, infinity pool and glass-walled dining hall"
+            class="w-full h-auto block border-t border-gold/30">
+
+          <div class="w-full aspect-video border-y border-gold/30">
+            <iframe
+              title="Map to Ceylon Elegance Villa, Kurunegala"
+              src="https://maps.google.com/maps?q=Ceylon%20Elegance%20Villa%2C%20Kurunegala%2C%20Sri%20Lanka&amp;z=14&amp;output=embed"
+              class="w-full h-full"
+              style="border:0;"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+          </div>
+
+          <div class="p-8 text-center">
+            <a
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=Ceylon+Elegance+Villa%2C+Kurunegala%2C+Sri+Lanka&amp;travelmode=driving"
+              target="_blank" rel="noopener"
+              class="btn-gold inline-block text-maroon-dark font-semibold text-sm uppercase tracking-widest rounded-full px-8 py-3">
+              <span aria-hidden="true">🧭</span> Get Directions to the Villa
+            </a>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- Panel 4: Thank You ---------- -->
+  <section class="panel bg-maroon-dark" data-panel="4" data-initial="T">
+    <div class="panel-monogram" aria-hidden="true">T</div>
+
+    <div class="relative flex flex-col items-center text-center px-6 z-10">
+      <p class="reveal font-heading text-2xl text-gold mb-2">Ishara &amp; Dinusha</p>
+      <p class="reveal font-body text-xs text-gold-light/80 tracking-widest max-w-md">With love, we welcome you to witness and celebrate this joyous occasion with us.</p>
+      <div class="reveal gold-line w-32 my-6"></div>
+    </div>
+
+  </section>
+
+</div>
+
+<script>
+  // ---------- 1. Panel deck: structure, transitions, auto-advance, swipe/wheel/keys ----------
+  // Switch the transition style here: 'crossfade' | 'slide' | 'curtain' | 'petalwipe'
+  const TRANSITION = 'crossfade';
+
+  (function () {
+    const deck = document.getElementById('panel-deck');
+    const panels = Array.from(document.querySelectorAll('.panel'));
+    const dotsContainer = document.getElementById('panel-dots');
+    const curtain = document.getElementById('curtain-sweep');
+    const petalLayer = document.getElementById('petalwipe-layer');
+    const TRANSITION_MS = 900;
+
+    deck.dataset.transition = TRANSITION;
+
+    let current = 0;
+    let transitioning = false;
+
+    // build nav dots
+    panels.forEach((p, i) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'panel-dot' + (i === 0 ? ' active' : '');
+      dot.setAttribute('aria-label', 'Go to panel ' + (i + 1));
+      dot.addEventListener('click', () => { userInteracted(); goTo(i); });
+      dotsContainer.appendChild(dot);
+    });
+    const dots = Array.from(dotsContainer.children);
+
+    // precompute stagger delays once (static per panel; CSS var read via .reveal/.event-row rules)
+    panels.forEach((panel) => {
+      panel.querySelectorAll('.reveal').forEach((el, i) => {
+        if (!el.style.getPropertyValue('--reveal-delay')) {
+          el.style.setProperty('--reveal-delay', (i * 0.15) + 's');
+        }
+      });
+      panel.querySelectorAll('.event-row').forEach((el, i) => {
+        if (!el.style.getPropertyValue('--row-delay')) {
+          el.style.setProperty('--row-delay', (i * 0.18) + 's');
+        }
+      });
+    });
+
+    // panels now advance only by manual swipe/scroll/click/keyboard —
+    // no automatic timer-driven advancing
+    function userInteracted() {}
+    function resetAutoAdvance() {}
+
+    function setWillChange(panel, on) {
+      panel.style.willChange = on ? 'transform, opacity, filter' : 'auto';
+    }
+
+    function finishTransition(prevPanel) {
+      prevPanel.classList.remove('outgoing');
+      setWillChange(prevPanel, false);
+      transitioning = false;
+      if (window.__flowerBorderSettle) window.__flowerBorderSettle();
+    }
+
+    // crossfade / slide: both panels animate simultaneously via CSS classes
+    function runSimultaneous(prevPanel, nextPanel) {
+      nextPanel.classList.add('incoming-start');
+      void nextPanel.offsetWidth; // force reflow so the browser registers the start state
+      setWillChange(nextPanel, true);
+
+      requestAnimationFrame(() => {
+        nextPanel.classList.remove('incoming-start');
+        nextPanel.classList.add('active');
+        prevPanel.classList.remove('active');
+        prevPanel.classList.add('outgoing');
+      });
+
+      setTimeout(() => finishTransition(prevPanel), TRANSITION_MS);
+    }
+
+    // curtain: sweep fully covers the screen, content swaps behind it, sweeps off
+    function runCurtain(prevPanel, nextPanel) {
+      curtain.classList.remove('sweep-out');
+      curtain.classList.add('sweep-in');
+
+      setTimeout(() => {
+        prevPanel.classList.remove('active');
+        nextPanel.classList.add('active');
+
+        curtain.classList.remove('sweep-in');
+        curtain.classList.add('sweep-out');
+
+        setTimeout(() => {
+          curtain.classList.remove('sweep-out');
+          curtain.style.transform = 'translateX(-100%)';
+          finishTransition(prevPanel);
+        }, 450);
+      }, 450);
+    }
+
+    // petalwipe: a burst of petals rises to cover the screen, content swaps
+    // behind them, then they continue up and off
+    function runPetalwipe(prevPanel, nextPanel) {
+      const count = 25;
+      const petals = [];
+      for (let i = 0; i < count; i++) {
+        const p = document.createElement('div');
+        p.className = 'wipe-petal';
+        p.style.left = (Math.random() * 100) + 'vw';
+        p.style.transitionDelay = (i * 0.02) + 's';
+        petalLayer.appendChild(p);
+        petals.push(p);
+      }
+
+      requestAnimationFrame(() => {
+        petals.forEach((p) => p.classList.add('rising'));
+      });
+
+      const riseDone = 0.55 * 1000 + count * 0.02 * 1000;
+      setTimeout(() => {
+        prevPanel.classList.remove('active');
+        nextPanel.classList.add('active');
+
+        petals.forEach((p) => p.classList.add('exiting'));
+
+        setTimeout(() => {
+          petals.forEach((p) => p.remove());
+          finishTransition(prevPanel);
+        }, 550 + 350);
+      }, riseDone);
+    }
+
+    function goTo(index) {
+      if (transitioning || index === current || index < 0 || index >= panels.length) return;
+      transitioning = true;
+
+      const prevPanel = panels[current];
+      const nextPanel = panels[index];
+
+      // navigating back to the intro panel: undo the one-time "doors are
+      // opening" fade so its title/names/date are visible again
+      if (index === 0) {
+        const introEl = panels[0].querySelector('.intro-content');
+        if (introEl) introEl.classList.remove('doors-opening');
+      }
+
+      deck.dataset.direction = index > current ? 'forward' : 'back';
+
+      dots[current].classList.remove('active');
+      dots[index].classList.add('active');
+      current = index;
+
+      if (TRANSITION === 'curtain') {
+        runCurtain(prevPanel, nextPanel);
+      } else if (TRANSITION === 'petalwipe') {
+        runPetalwipe(prevPanel, nextPanel);
+      } else {
+        runSimultaneous(prevPanel, nextPanel);
+      }
+
+      resetAutoAdvance();
+    }
+
+    // ---------- Intro build-in + door-opening (panel 0 -> panel 1 only) ----------
+    // The doors only open when the guest taps "Open Invitation" — no
+    // automatic timer-driven opening.
+
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const introContent = panels[0].querySelector('.intro-content');
+    let doorsOpened = false;
+
+    function openDoors() {
+      if (doorsOpened) return;
+      doorsOpened = true;
+
+      const introPanel = panels[0];
+      const nextPanel = panels[1];
+
+      if (prefersReducedMotion) {
+        // simple, fast fallback — CSS handles the reduced 0.2s fade
+        introPanel.classList.remove('active');
+        nextPanel.classList.add('door-visible', 'active');
+        current = 1;
+        dots[0].classList.remove('active');
+        dots[1].classList.add('active');
+        transitioning = false;
+        resetAutoAdvance();
+        return;
+      }
+
+      // 1. text fades + blurs (no movement)
+      introContent.classList.add('doors-opening');
+
+      // 2. the next page becomes visible and its arch widens from the centre
+      nextPanel.style.willChange = 'clip-path';
+      nextPanel.classList.add('door-visible');
+      void nextPanel.offsetWidth; // force reflow before triggering the clip-path transition
+      nextPanel.classList.add('door-opening');
+
+      dots[0].classList.remove('active');
+      dots[1].classList.add('active');
+      current = 1;
+
+      setTimeout(() => {
+        nextPanel.style.willChange = 'auto';
+      }, 1100);
+
+      // content reveals 0.2s after the doors finish opening
+      setTimeout(() => {
+        introPanel.classList.remove('active');
+        nextPanel.classList.add('active');
+        transitioning = false;
+        resetAutoAdvance();
+      }, 1300);
+    }
+
+    transitioning = true; // lock swipe/wheel/keys/dots until the card intro begins
+
+    // starts the cover page's title build-in; the doors themselves only
+    // open on tap (see skipIntroHold below)
+    function beginCardIntro() {
+      panels[0].classList.add('active');
+    }
+    window.__beginCardIntro = beginCardIntro;
+
+    // tap/click/key anywhere during the hold skips straight to the opening
+    function skipIntroHold(e) {
+      // Some in-app browsers (e.g. WhatsApp's Android WebView) block this
+      // automatic attempt even though it's triggered by a real tap. When
+      // that happens, draw attention to the manual music button instead of
+      // failing silently (see window.__musicStartFailed below).
+      if (window.__startBgMusic) {
+        window.__startBgMusic().catch(() => {
+          if (window.__musicStartFailed) window.__musicStartFailed();
+        });
+      }
+      if (doorsOpened) return;
+      openDoors();
+    }
+    panels[0].addEventListener('click', skipIntroHold);
+    panels[0].addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') skipIntroHold(e);
+    });
+
+    function activePanelInner() {
+      return panels[current].querySelector('.panel-inner');
+    }
+
+    // when a panel has internally-scrollable content (the Event Details panel),
+    // only change panels once that content is scrolled to its edge
+    function atScrollBoundary(dir) {
+      const inner = activePanelInner();
+      if (!inner) return true;
+      if (dir > 0) return inner.scrollTop + inner.clientHeight >= inner.scrollHeight - 4;
+      return inner.scrollTop <= 4;
+    }
+
+    // touch swipe — up or left goes forward, down or right goes back
+    let touchStartX = 0;
+    let touchStartY = 0;
+    const MIN_SWIPE = 50;
+
+    deck.addEventListener('touchstart', (e) => {
+      touchStartX = e.touches[0].clientX;
+      touchStartY = e.touches[0].clientY;
+    }, { passive: true });
+
+    deck.addEventListener('touchend', (e) => {
+      const dx = touchStartX - e.changedTouches[0].clientX;
+      const dy = touchStartY - e.changedTouches[0].clientY;
+      const horizontal = Math.abs(dx) > Math.abs(dy);
+      const distance = horizontal ? dx : dy;
+      if (Math.abs(distance) < MIN_SWIPE) return;
+
+      const dir = distance > 0 ? 1 : -1; // swipe up/left => forward, down/right => back
+      if (!horizontal && !atScrollBoundary(dir)) return; // let vertical content scroll
+      userInteracted();
+      goTo(current + dir);
+    }, { passive: true });
+
+    // mouse wheel / trackpad
+    let wheelLock = false;
+    deck.addEventListener('wheel', (e) => {
+      const dir = e.deltaY > 0 ? 1 : -1;
+      if (!atScrollBoundary(dir)) return; // let the panel's own content scroll
+      e.preventDefault();
+      if (wheelLock) return;
+      wheelLock = true;
+      userInteracted();
+      goTo(current + dir);
+      setTimeout(() => { wheelLock = false; }, TRANSITION_MS + 200);
+    }, { passive: false });
+
+    // keyboard — arrow keys and spacebar
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') {
+        e.preventDefault();
+        userInteracted();
+        goTo(current + 1);
+      }
+      if (e.key === 'ArrowUp' || e.key === 'ArrowLeft' || e.key === 'PageUp') {
+        userInteracted();
+        goTo(current - 1);
+      }
+    });
+  })();
+
+  // ---------- Start the cover page's build-in immediately (no envelope step) ----------
+  (function () {
+    if (window.__beginCardIntro) window.__beginCardIntro();
+  })();
+
+  // ---------- 5. Countdown Timer ----------
+  (function () {
+    // Registration date/time from the invitation
+    const weddingDate = new Date('2026-12-21T10:37:00+05:30').getTime();
+
+    const daysEl = document.getElementById('cd-days');
+    const hoursEl = document.getElementById('cd-hours');
+    const minutesEl = document.getElementById('cd-minutes');
+    const secondsEl = document.getElementById('cd-seconds');
+
+    function pad(n) { return String(n).padStart(2, '0'); }
+
+    function update() {
+      const now = new Date().getTime();
+      const distance = weddingDate - now;
+
+      if (distance <= 0) {
+        daysEl.textContent = hoursEl.textContent = minutesEl.textContent = secondsEl.textContent = '00';
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      daysEl.textContent = pad(days);
+      hoursEl.textContent = pad(hours);
+      minutesEl.textContent = pad(minutes);
+      secondsEl.textContent = pad(seconds);
+    }
+
+    update();
+    setInterval(update, 1000);
+  })();
+
+  // ---------- Add to device calendar (downloads a .ics file) ----------
+  (function () {
+    const btn = document.getElementById('add-to-calendar');
+    if (!btn) return;
+
+    function icsEscape(str) {
+      return str.replace(/([,;])/g, '\\$1').replace(/\n/g, '\\n');
+    }
+
+    const TITLE = "Ishara & Dinusha's Marriage Registration";
+    const DETAILS = 'Marriage registration of Ishara Sampath & Dinusha Ranathunga at 10:37 AM.';
+    const LOCATION = 'Ceylon Elegance Villa, Kurunegala, Sri Lanka';
+    const START = '20261221T050700Z'; // 10:37 AM Sri Lanka time (UTC+5:30)
+    const END = '20261221T070700Z';   // 12:37 PM Sri Lanka time
+
+    // Android has no default .ics file handler on most devices, so a
+    // downloaded .ics file just silently lands in Downloads with no visible
+    // result. Google Calendar's web link is universally supported there and
+    // opens the "add event" screen directly, so route Android to it instead.
+    const isAndroid = /Android/i.test(navigator.userAgent);
+
+    btn.addEventListener('click', () => {
+      if (isAndroid) {
+        const params = new URLSearchParams({
+          action: 'TEMPLATE',
+          text: TITLE,
+          dates: `${START}/${END}`,
+          details: DETAILS,
+          location: LOCATION
+        });
+        window.open(`https://calendar.google.com/calendar/render?${params}`, '_blank');
+        return;
+      }
+
+      const lines = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Ishara & Dinusha Registration//EN',
+        'CALSCALE:GREGORIAN',
+        'BEGIN:VEVENT',
+        'UID:ishara-dinusha-registration-2026@wedding-card',
+        'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z',
+        'DTSTART:' + START,
+        'DTEND:' + END,
+        'SUMMARY:' + icsEscape(TITLE),
+        'DESCRIPTION:' + icsEscape(DETAILS),
+        'LOCATION:' + icsEscape(LOCATION),
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ];
+      const blob = new Blob([lines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'Ishara-Dinusha-Registration.ics';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    });
+  })();
+
+  // ---------- 6. Falling petals ----------
+  (function () {
+    const container = document.getElementById('petals-container');
+    const colors = ['#e6d4a3', '#c9a24b', '#e8c9a0']; // existing gold/terracotta tokens only
+    const count = Math.floor(Math.random() * 5) + 14; // 14–18
+    for (let i = 0; i < count; i++) {
+      const petal = document.createElement('div');
+      petal.className = 'petal';
+      const size = Math.floor(Math.random() * 10) + 8; // 8–18px
+      const duration = (Math.random() * 8 + 8); // 8–16s
+      const delay = -(Math.random() * duration); // negative: already mid-fall on load
+      const opacity = (Math.random() * 0.4 + 0.3).toFixed(2); // 0.3–0.7
+      const drift = Math.floor(Math.random() * 40) + 15; // sideways drift amount
+
+      petal.style.width = size + 'px';
+      petal.style.height = size + 'px';
+      petal.style.left = Math.random() * 100 + 'vw';
+      petal.style.animationDuration = duration + 's';
+      petal.style.animationDelay = delay + 's';
+      petal.style.setProperty('--petal-opacity', opacity);
+      petal.style.setProperty('--drift-x', drift + 'px');
+      petal.style.background = `linear-gradient(135deg, ${colors[i % colors.length]}, #c9a24b)`;
+      container.appendChild(petal);
+    }
+  })();
+
+  // ---------- 7. Soft floating light spots ----------
+  (function () {
+    const container = document.getElementById('light-spots-container');
+    const colors = ['#e6d4a3', '#e8c9a0', '#c9a24b']; // existing tokens only
+    const count = Math.floor(Math.random() * 2) + 5; // 5–6
+    for (let i = 0; i < count; i++) {
+      const spot = document.createElement('div');
+      spot.className = 'light-spot';
+      const size = Math.floor(Math.random() * 120) + 140; // 140–260px
+      const duration = (Math.random() * 8 + 12); // 12–20s
+      const x = Math.floor(Math.random() * 80) - 40;
+      const y = Math.floor(Math.random() * 80) - 40;
+
+      spot.style.width = size + 'px';
+      spot.style.height = size + 'px';
+      spot.style.left = Math.random() * 100 + 'vw';
+      spot.style.top = Math.random() * 100 + 'vh';
+      spot.style.background = `radial-gradient(circle, ${colors[i % colors.length]}, transparent 70%)`;
+      spot.style.setProperty('--spot-duration', duration + 's');
+      spot.style.setProperty('--spot-x', x + 'px');
+      spot.style.setProperty('--spot-y', y + 'px');
+      container.appendChild(spot);
+    }
+  })();
+
+  // ---------- 8. Music toggle ----------
+  (function () {
+    const toggle = document.getElementById('music-toggle');
+    const audio = document.getElementById('bg-music');
+    const TARGET_VOLUME = 0.55;
+    let playing = false;
+    let fadeTimer = null;
+
+    audio.volume = 0;
+
+    function fadeTo(target, duration) {
+      clearInterval(fadeTimer);
+      const steps = 30;
+      const stepTime = duration / steps;
+      const stepAmount = (target - audio.volume) / steps;
+      let count = 0;
+      fadeTimer = setInterval(() => {
+        count++;
+        audio.volume = Math.min(1, Math.max(0, audio.volume + stepAmount));
+        if (count >= steps) {
+          audio.volume = target;
+          clearInterval(fadeTimer);
+          if (target === 0) audio.pause();
+        }
+      }, stepTime);
+    }
+
+    function startPlaying() {
+      if (playing) return Promise.resolve();
+      playing = true;
+      fadeTo(TARGET_VOLUME, 1400);
+      toggle.classList.add('playing');
+      toggle.title = 'Pause background music';
+      return audio.play().catch((err) => {
+        // Some in-app browsers (e.g. WhatsApp's Android WebView) silently
+        // block play() even on a real tap. Revert the UI so the toggle
+        // reflects reality, and let the caller react (see the nudge below).
+        playing = false;
+        toggle.classList.remove('playing');
+        toggle.title = 'Play background music';
+        fadeTo(0, 0);
+        throw err;
+      });
+    }
+
+    function stopPlaying() {
+      if (!playing) return;
+      fadeTo(0, 900);
+      toggle.classList.remove('playing');
+      toggle.title = 'Play background music';
+      playing = false;
+    }
+
+    toggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      toggle.classList.remove('needs-tap');
+      playing ? stopPlaying() : startPlaying().catch(() => {});
+    });
+
+    // Exposed so the "Open Invitation" tap (the very first interaction on
+    // the card) can start the music directly — browsers block audio with
+    // sound until a real user gesture, and that tap is the most reliable
+    // one we have, more so than a generic first click/tap listener which
+    // some in-app browsers (e.g. WhatsApp's) don't forward reliably.
+    window.__startBgMusic = startPlaying;
+    window.__musicStartFailed = () => toggle.classList.add('needs-tap');
+
+    // Try true autoplay too, in case the browser allows it.
+    audio.play().then(() => {
+      fadeTo(TARGET_VOLUME, 1400);
+      toggle.classList.add('playing');
+      toggle.title = 'Pause background music';
+      playing = true;
+    }).catch(() => {
+      const startOnFirstInteraction = () => {
+        startPlaying();
+        document.removeEventListener('click', startOnFirstInteraction);
+        document.removeEventListener('touchstart', startOnFirstInteraction);
+        document.removeEventListener('keydown', startOnFirstInteraction);
+      };
+      document.addEventListener('click', startOnFirstInteraction, { once: true });
+      document.addEventListener('touchstart', startOnFirstInteraction, { once: true });
+      document.addEventListener('keydown', startOnFirstInteraction, { once: true });
+    });
+  })();
+
+  // ---------- 9. Water ripple click effect ----------
+  (function () {
+    document.addEventListener('click', (e) => {
+      const ripple = document.createElement('div');
+      ripple.className = 'click-ripple';
+      ripple.style.left = e.clientX + 'px';
+      ripple.style.top = e.clientY + 'px';
+      document.body.appendChild(ripple);
+      setTimeout(() => ripple.remove(), 1200);
+    });
+  })();
+
+</script>
+
+</body>
+</html>
